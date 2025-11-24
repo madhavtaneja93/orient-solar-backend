@@ -1,0 +1,35 @@
+[
+  {
+    "id": "OS-1001",
+    "site": "Rooftop – Delhi",
+    "customer": "Akash Jain",
+    "issue": "Grid fail / no power",
+    "status": "OPEN",
+    "priority": "HIGH",
+    "since": "2025-11-14T10:21:00Z",
+    "source": "APP",
+    "deviceId": "OS-HYB-DEL-00021"
+  },
+  {
+    "id": "OS-1002",
+    "site": "Warehouse – Gurgaon",
+    "customer": "Mehta Logistics",
+    "issue": "Low battery backup",
+    "status": "IN_PROGRESS",
+    "priority": "MEDIUM",
+    "since": "2025-11-13T19:05:00Z",
+    "source": "APP",
+    "deviceId": "OS-HYB-GGN-00011"
+  },
+  {
+    "id": "OS-1003",
+    "site": "Villa – Noida",
+    "customer": "Ridhima Taneja",
+    "issue": "Wi-Fi disconnecting",
+    "status": "RESOLVED",
+    "priority": "LOW",
+    "since": "2025-11-12T08:30:00Z",
+    "source": "APP",
+    "deviceId": "OS-HYB-NOIDA-00003"
+  }
+]

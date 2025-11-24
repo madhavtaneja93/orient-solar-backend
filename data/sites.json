@@ -1,0 +1,13 @@
+[
+  {
+    "id": "OS-HYB-DEL-00021",
+    "name": "Delhi – Residential Hybrid 5kW",
+    "status": "ONLINE",
+    "pvPowerKw": 3.24,
+    "batterySoc": 78,
+    "loadPowerKw": 1.92,
+    "gridStatus": "Healthy",
+    "energyTodayMWh": 0.18,
+    "lastSeen": "2025-11-16T10:00:00Z"
+  }
+]

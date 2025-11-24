@@ -1,0 +1,11 @@
+{
+  "siteId": "SITE-001",
+  "pvPower": 2433,
+  "loadPower": 1496,
+  "batterySOC": 88,
+  "gridVoltage": 230,
+  "gridFrequency": 50,
+  "batteryVoltage": 52.05014425,
+  "inverterMode": "GRID_TIE",
+  "lastSeen": "2025-11-24T06:18:16.603Z"
+}

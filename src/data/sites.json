@@ -1,0 +1,22 @@
+[
+  {
+    "id": "SITE-001",
+    "name": "Rooftop – Delhi",
+    "type": "Hybrid 5kW",
+    "status": "online",
+    "batterySOC": 78,
+    "pvPower": 3.24,
+    "loadPower": 1.92,
+    "lastSeen": "2025-11-15T10:30:00Z"
+  },
+  {
+    "id": "SITE-002",
+    "name": "Warehouse – Gurgaon",
+    "type": "Off-grid 3kW",
+    "status": "online",
+    "batterySOC": 54,
+    "pvPower": 2.10,
+    "loadPower": 1.30,
+    "lastSeen": "2025-11-15T10:20:00Z"
+  }
+]
